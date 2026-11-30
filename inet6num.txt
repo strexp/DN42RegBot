@@ -1925,6 +1925,7 @@ fda7:22d2:66d6::_48
 fda7:3ae7:e04c::_64
 fda7:3ae7:e04d::_48
 fda7:54c1:4932::_48
+fda7:6dfb:6ac8::_48
 fda7:a114:4f0e::_48
 fda7:c200:6800::_48
 fda7:cc6e:ccd9::_48
@@ -2667,7 +2668,6 @@ fdee:6aaa:1d9::_48
 fdee:7111:92dd::_48
 fdee:9bff:b001::_48
 fdee:a02a:e834::_48
-fdee:ac14:e700::_48
 fdee:ac5:badf::_48
 fdee:c5:de42::_48
 fdee:d21b:6b8b::_48

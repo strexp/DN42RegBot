@@ -228,6 +228,7 @@ ccchh.dn42
 cccihl.dn42
 cclin.dn42
 cda.dn42
+cdn.dn42
 cdubs.dn42
 cell.dn42
 cellardoor.dn42
@@ -613,6 +614,7 @@ hjm233.dn42
 hjt.dn42
 holy-terra.dn42
 homecloud.dn42
+hoshizukimio.dn42
 hosting.dn42
 housepanther.dn42
 hpg.dn42
@@ -978,6 +980,7 @@ n9.dn42
 nadeen.dn42
 nahfe.dn42
 naivetomcat.dn42
+nanami.dn42
 naominet.dn42
 naomu.dn42
 napshome.dn42
@@ -1407,6 +1410,7 @@ tilder.dn42
 timando.dn42
 time.dn42
 timxzhao.dn42
+tinker.dn42
 tk.dn42
 tkn.dn42
 tms.dn42

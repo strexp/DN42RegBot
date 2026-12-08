@@ -96,6 +96,7 @@ arna13.dn42
 arteinx.dn42
 as207510.dn42
 as39792.dn42
+as4242420104.dn42
 as4242420119.dn42
 as4242420138.dn42
 as4242420149.dn42
@@ -117,7 +118,6 @@ as4242421815.dn42
 as4242421988.dn42
 as4242422002.dn42
 as4242422027.dn42
-as4242422092.dn42
 as4242422522.dn42
 as4242422550.dn42
 as4242422563.dn42
@@ -811,7 +811,6 @@ listder.dn42
 litschi.dn42
 lives.dn42
 liwujun.dn42
-ln.dn42
 lnxm8.dn42
 loaderror.dn42
 locray.dn42
@@ -1116,7 +1115,6 @@ pco.dn42
 pcorp.dn42
 pdostal.dn42
 peanuts.dn42
-pebkac.dn42
 peer.dn42
 peer1ng.dn42
 perchnet.dn42

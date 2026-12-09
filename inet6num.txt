@@ -633,6 +633,7 @@ fd2e:5e5e:8a3d::_48
 fd2e:6689:ffe6::_48
 fd2e:8855:2292::_48
 fd2e:8f3c:8414::_48
+fd2e:9b07:318c::_48
 fd2e:9fea:c7ed::_48
 fd2e:b71f:7983::_48
 fd2e:d3a8:d041::_48
@@ -2660,6 +2661,7 @@ fded:9e31:611::_48
 fded:9e31:ffee::_48
 fded:aab3:fb63::_48
 fded:ca:efd::_48
+fded:d00:721::_48
 fded:dc8a:cdd::_48
 fded:e0fd:5fe::_48
 fded:ef8b:3abc::_48

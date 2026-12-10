@@ -771,6 +771,7 @@ kusu.dn42
 kutouakira.dn42
 kvm.dn42
 ky.dn42
+kyanet.dn42
 kyuss.dn42
 kz.dn42
 l4rs.dn42
@@ -1543,6 +1544,7 @@ xxr.dn42
 xxz.dn42
 xys20071111.dn42
 xytoki.dn42
+xyz1024.dn42
 y.dn42
 yacy.dn42
 yamakaja.dn42

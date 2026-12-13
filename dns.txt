@@ -142,6 +142,7 @@ atolm.dn42
 atp.dn42
 atr.dn42
 auth.dn42
+avenant.dn42
 avkean.dn42
 b.dn42
 b0ride.dn42

@@ -792,6 +792,7 @@ lee.dn42
 leewaytech.dn42
 legodard.dn42
 lehnux.dn42
+lemofizz.dn42
 lemonrfx.dn42
 lernet.dn42
 lettuce.dn42
@@ -1175,6 +1176,7 @@ psdev.dn42
 psm.dn42
 pub.dn42
 pudunet.dn42
+puky.dn42
 purofle.dn42
 purrdeta.dn42
 pvn.dn42
@@ -1614,3 +1616,4 @@ zwirbu.dn42
 zyc.dn42
 zyner.dn42
 zz.dn42
+zzing123.dn42

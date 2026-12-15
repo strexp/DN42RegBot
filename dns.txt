@@ -50,6 +50,7 @@ adr.dn42
 aerath.dn42
 aerioncloud.dn42
 aeris.dn42
+aethercom.dn42
 afilini.dn42
 afn.dn42
 aftbit.dn42
@@ -95,6 +96,7 @@ ariac.dn42
 arna13.dn42
 arteinx.dn42
 as207510.dn42
+as33711.dn42
 as39792.dn42
 as4242420104.dn42
 as4242420119.dn42
@@ -1459,7 +1461,6 @@ unknownts.dn42
 unx0.dn42
 uright.dn42
 usman.dn42
-uvok.dn42
 uwu.dn42
 uwutel.dn42
 uzb-dev.dn42

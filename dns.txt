@@ -164,6 +164,7 @@ bbs-80.dn42
 bbs.dn42
 bbtech.dn42
 bd.dn42
+bd1dkw.dn42
 bdisco.dn42
 be0ba.dn42
 beanstalk.dn42
@@ -1563,6 +1564,7 @@ ykino.dn42
 ylck.dn42
 yllwfsh.dn42
 yori.dn42
+york.dn42
 youngchief.dn42
 yp.dn42
 yuan1182.dn42

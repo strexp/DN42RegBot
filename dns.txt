@@ -1219,6 +1219,7 @@ rfc-editor.dn42
 rfc6921.dn42
 rgn.dn42
 rhmn.dn42
+richo.dn42
 rickroll.dn42
 rivensbane.dn42
 rix.dn42

@@ -2654,6 +2654,7 @@ fdeb:2abe:1fb2::_48
 fdeb:4dbe:cc98::_48
 fdeb:5e5c:43bb::_48
 fdeb:675:4242::_48
+fdeb:7301:7b0c::_48
 fdeb:af9a:8376::_48
 fdeb:b3f0:5f07::_48
 fdeb:d925:32e2::_48

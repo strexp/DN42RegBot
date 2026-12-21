@@ -372,6 +372,7 @@ e396.dn42
 e621ng.dn42
 e75ti.dn42
 eb.dn42
+ebeard2.dn42
 ebtk.dn42
 ecc83.dn42
 echonet.dn42
@@ -1113,6 +1114,7 @@ owo.dn42
 oxygen.dn42
 pacificpacket.dn42
 packetloss.dn42
+packetpika.dn42
 pages.dn42
 panda.dn42
 papadakis-it.dn42
@@ -1531,6 +1533,7 @@ wyf.dn42
 wzwtt.dn42
 x.dn42
 x0ul.dn42
+xchg.dn42
 xcnode.dn42
 xelantro.dn42
 xeno.dn42

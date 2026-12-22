@@ -2607,6 +2607,7 @@ fde5:ed7a:c224::_48
 fde6:16d4:21bf::_48
 fde6:36fc:c985::_64
 fde6:64:a11b::_48
+fde6:817d:ff::_48
 fde6:a09a:b373::_48
 fde6:dbcf:976c::_48
 fde7:32ae:ee77::_48

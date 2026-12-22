@@ -1711,6 +1711,7 @@ fd8d:30a6:6dd5::_48
 fd8d:7909:ce8d::_48
 fd8d:7d:b1dd::_48
 fd8d:aa08:49ce::_48
+fd8d:e52c:45ca::_48
 fd8e:1a1:2a0::_48
 fd8e:1fa4:e241::_48
 fd8e:2d8f:aca8::_48

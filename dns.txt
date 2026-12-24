@@ -1239,6 +1239,7 @@ rose.dn42
 rosegarden.dn42
 rosmontis.dn42
 route404.dn42
+route57.dn42
 route66.dn42
 routedbits.dn42
 routeplex.dn42
@@ -1434,6 +1435,7 @@ tms.dn42
 tmwawpl.dn42
 tobast.dn42
 tobi.dn42
+tokanet.dn42
 tombii.dn42
 tools.dn42
 tor.dn42

@@ -542,6 +542,7 @@ furry.dn42
 futex.dn42
 fvds.dn42
 fxnet.dn42
+gabaweb.dn42
 gabrielggr.dn42
 gaialab.dn42
 galnet.dn42
@@ -1494,6 +1495,7 @@ vinishor.dn42
 viruskin.dn42
 viyerelu.dn42
 vlan1.dn42
+vmajster.dn42
 vmm.dn42
 vncent.dn42
 voidlabs.dn42

@@ -1006,7 +1006,6 @@ nbixyz.dn42
 nbk.dn42
 nbookham.dn42
 ncnsr.dn42
-ncts.dn42
 nebelwerk.dn42
 neko.dn42
 nekoid.dn42
@@ -1091,6 +1090,7 @@ nw.dn42
 nya.dn42
 nyan.dn42
 nybble.dn42
+nyktas.dn42
 oauth.dn42
 oganesson.dn42
 ogelpre.dn42

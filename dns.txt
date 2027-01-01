@@ -1335,6 +1335,7 @@ silverha.dn42
 simito.dn42
 simplelogin.dn42
 sin.dn42
+siro.dn42
 sironeko.dn42
 sisy.dn42
 six.dn42

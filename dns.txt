@@ -687,6 +687,7 @@ ipxo.dn42
 irc.dn42
 iris.dn42
 ishrak.dn42
+isotope.dn42
 italia.dn42
 itsmorefun.dn42
 iulian.dn42
